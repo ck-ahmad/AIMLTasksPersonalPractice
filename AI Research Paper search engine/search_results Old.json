@@ -1,0 +1,27 @@
+[
+    {
+        "id":"abs-0810.4752v1",
+        "Text":"Statistical Learning Theory: Models, Concepts, and Results . statistical learning theory provides the theoretical basis for many of today s machine learning algorithms in this article we attempt to give a gentle non technical overview over the key ideas and insights of statistical learning theory we target at a broad audience not necessarily machine learning researchers this paper can serve as a starting point for people who want to get an overview on the field before diving into technical details",
+        "similarity":0.6103790594
+    },
+    {
+        "id":"abs-2302.05449v5",
+        "Text":"Heckerthoughts . this manuscript is technical memoir about my work at stanford and microsoft research included are fundamental concepts central to machine learning and artificial intelligence applications of these concepts and stories behind their creation",
+        "similarity":0.5910555541
+    },
+    {
+        "id":"abs-0904.3667v1",
+        "Text":"Considerations upon the Machine Learning Technologies . artificial intelligence offers superior techniques and methods by which problems from diverse domains may find an optimal solution the machine learning technologies refer to the domain of artificial intelligence aiming to develop the techniques allowing the computers to learn some systems based on machine learning technologies tend to eliminate the necessity of the human intelligence while the others adopt a man machine collaborative approach",
+        "similarity":0.5827484358
+    },
+    {
+        "id":"abs-1808.02213v1",
+        "Text":"Importance of the Mathematical Foundations of Machine Learning Methods\n  for Scientific and Engineering Applications . there has been a lot of recent interest in adopting machine learning methods for scientific and engineering applications this has in large part been inspired by recent successes and advances in the domains of natural language processing nlp and image classification ic however scientific and engineering problems have their own unique characteristics and requirements raising new challenges for effective design and deployment of machine learning approaches there is a strong need for further mathematical developments on the foundations of machine learning methods to increase the level of rigor of employed methods and to ensure more reliable and interpretable results also as reported in the recent literature on state of the art results and indicated by the no free lunch theorems of statistical learning theory incorporating some form of inductive bias and domain knowledge is essential to success consequently even for existing and widely used methods there is a strong need for further mathematical work to facilitate ways to incorporate prior scientific knowledge and related inductive biases into learning frameworks and algorithms we briefly discuss these topics and discuss some ideas proceeding in this direction",
+        "similarity":0.5685770864
+    },
+    {
+        "id":"abs-1601.03642v1",
+        "Text":"Creativity in Machine Learning . recent machine learning techniques can be modified to produce creative results those results did not exist before it is not a trivial combination of the data which was fed into the machine learning system the obtained results come in multiple forms as images as text and as audio this paper gives a high level overview of how they are created and gives some examples it is meant to be a summary of the current work and give people who are new to machine learning some starting points",
+        "similarity":0.5565899213
+    }
+]
