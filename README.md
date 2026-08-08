@@ -10,7 +10,7 @@ A collection of AI/ML projects — each one self-contained with its own stack, p
 
 | # | Project | Status |
 |---|---|---|
-| 1 | [AI Research Paper Search Engine](#-project-1-ai-research-paper-search-engine) | 🚧 In Progress |
+| 1 | [AI Research Paper Search Engine](#-project-1-ai-research-paper-search-engine) | ✅  Done |
 
 ---
 
@@ -98,9 +98,8 @@ Raw arXiv Corpus
 | Save embeddings locally | ✅ Done |
 | Upload embeddings to Qdrant | ✅ Done |
 | Build semantic search (query → k-NN retrieval) | ✅ Done |
-| Train SBERT/BERT classifier (topic/category) | ✅ Done (via SBERT) |
-| Serve via FastAPI | ⏳ Later |
-| Build frontend | ⏳ Last |
+| Train SBERT/BERT classifier (topic/category) | ✅ Done (via SBERT & BERT) |
+
 
 **Current focus:** standing up a persistent Qdrant collection to move off local embedding files and support live semantic search queries, followed by the API layer and frontend.
 
